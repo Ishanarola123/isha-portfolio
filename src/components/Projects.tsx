@@ -285,17 +285,6 @@ const Projects: React.FC<ProjectsProps> = ({ projects, selectedSkill, onClearFil
                     <span>Marketing Site</span>
                   </a>
                 )}
-                {activeProject.liveUrl && (
-                  <a
-                    href={activeProject.liveUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-1.5 px-4 py-2 bg-blue-600 hover:bg-blue-500 text-white rounded-full text-xs font-semibold shadow-md transition-colors"
-                  >
-                    <span>View Live</span>
-                    <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
-                )}
                 <button
                   onClick={() => setActiveProject(null)}
                   className="px-5 py-2 rounded-full border border-slate-700 hover:border-slate-600 text-slate-300 hover:text-white text-xs font-semibold bg-transparent cursor-pointer"

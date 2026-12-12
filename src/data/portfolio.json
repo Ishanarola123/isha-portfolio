@@ -362,6 +362,44 @@
       ],
       "status": "Live",
       "duration": "2026"
+    },
+    {
+      "id": 7,
+      "title": "DiamondSaaS (Diamond Worklog)",
+      "category": "Multi-Tenant SaaS & Operations Portal",
+      "company": "Personal Project",
+      "teamSize": 1,
+      "technologies": [
+        "Next.js 14",
+        "ReactJS",
+        "TypeScript",
+        "Redux Toolkit (RTK Query)",
+        "Tailwind CSS",
+        "Material UI",
+        "Node.js",
+        "MongoDB",
+        "Mongoose",
+        "JWT",
+        "bcryptjs",
+        "ExcelJS",
+        "Decimal.js",
+        "Zod"
+      ],
+      "liveUrl": "https://diamond-worklog.vercel.app/",
+      "description": "Multi-tenant SaaS web application built for diamond manufacturing workshops to streamline daily artisan work logging, precision piece-rate wage calculations, production reporting, and cross-tenant platform administration.",
+      "features": [
+        "Dual portal architecture for Platform Super Admins and Company Workspaces with strict server-side multi-tenant data isolation",
+        "Role-based access control (Platform Admin, Company Admin, Manager, Staff) with customizable per-user permissions and multi-company workspace switching",
+        "Subscription tier and quota management enforcing worker limits, user seat caps, monthly entry limits, and feature entitlements",
+        "Daily diamond work entry logging with auto-populated worker rates, high-precision wage calculation (Ready Qty × Rate) using Decimal.js, and automatic batch status tracking (Pending, Work in Progress, Completed with variance)",
+        "Searchable and paginated work history ledger with filters by year, month, worker, process stage, batch status, and Kapan/Lot number",
+        "Diamond worker (artisan) and manufacturing process (e.g., 4P, TP) management with configurable default rates",
+        "Financial and production reports featuring daily, monthly, worker-wise, and process-wise summaries with print-friendly views",
+        "Multi-worksheet Excel (.XLSX) export using ExcelJS with formatted currency cells, auto-filters, and an executive summary breakdown",
+        "Company registration and platform admin approval/suspension workflow with audit logging"
+      ],
+      "status": "Completed",
+      "duration": "2026"
     }
   ],
   "education": [
